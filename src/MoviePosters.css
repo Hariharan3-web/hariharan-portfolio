@@ -1,0 +1,130 @@
+.movie-gallery {
+  padding: 100px 7%;
+  background: #050b18;
+  min-height: 100vh;
+}
+
+.movie-gallery-heading {
+  margin-bottom: 50px;
+}
+
+.movie-gallery-heading > span {
+  color: #087bff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.movie-gallery-heading h2 {
+  color: #fff;
+  font-size: clamp(40px, 5vw, 65px);
+  font-weight: 800;
+  margin-top: 15px;
+}
+
+.movie-gallery-heading h2 span {
+  color: #087bff;
+}
+
+.movie-gallery-heading p {
+  color: #aab8d0;
+  margin-top: 15px;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 600px;
+}
+
+.movie-poster-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.movie-poster-card {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #0b172b;
+  border: 1px solid #19365b;
+  cursor: pointer;
+}
+
+.movie-poster-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 0.5s ease;
+}
+
+.movie-poster-card:hover img {
+  transform: scale(1.04);
+}
+
+.poster-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 25px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.8));
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.poster-overlay span {
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.movie-poster-card:hover .poster-overlay {
+  opacity: 1;
+}
+
+.poster-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0, 0, 0, 0.95);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.poster-lightbox img {
+  max-width: 90%;
+  max-height: 90vh;
+  object-fit: contain;
+}
+
+.poster-close {
+  position: absolute;
+  top: 20px;
+  right: 35px;
+  background: none;
+  border: none;
+  color: white;
+  font-size: 45px;
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .movie-poster-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .movie-gallery {
+    padding: 70px 6%;
+  }
+
+  .movie-poster-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

@@ -1,0 +1,192 @@
+
+.branding-section {
+  padding: 110px 7%;
+  background: #050b18;
+  min-height: 100vh;
+}
+
+.branding-heading {
+  margin-bottom: 55px;
+}
+
+.branding-heading > span {
+  color: #078bff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.branding-heading h2 {
+  color: white;
+  font-size: clamp(40px, 5vw, 65px);
+  margin-top: 18px;
+  font-weight: 800;
+}
+
+.branding-heading h2 span {
+  color: #087bff;
+}
+
+.branding-heading p {
+  color: #aab8d0;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.branding-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 35px;
+}
+
+.brand-card {
+  background: #0b172b;
+  border: 1px solid #19365b;
+  border-radius: 20px;
+  overflow: hidden;
+  transition: 0.4s ease;
+}
+
+.brand-card:hover {
+  transform: translateY(-10px);
+  border-color: #078bff;
+  box-shadow: 0 15px 45px rgba(0, 100, 255, 0.15);
+}
+
+.brand-image {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+  background: #101d32;
+}
+
+.brand-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.brand-card:hover .brand-image img {
+  transform: scale(1.06);
+}
+
+.brand-number {
+  position: absolute;
+  top: 18px;
+  left: 20px;
+  color: white;
+  background: rgba(5, 11, 24, 0.8);
+  padding: 9px 15px;
+  border-radius: 30px;
+}
+
+.brand-view {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  background: #087bff;
+  color: white;
+  padding: 12px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 13px;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: 0.3s;
+}
+
+.brand-card:hover .brand-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.brand-info {
+  padding: 28px;
+}
+
+.brand-info > span {
+  color: #078bff;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.brand-info h3 {
+  color: white;
+  font-size: 25px;
+  margin: 12px 0;
+}
+
+.brand-info p {
+  color: #aab8d0;
+  line-height: 1.8;
+  font-size: 14px;
+}
+
+.brand-info a {
+  display: inline-block;
+  margin-top: 20px;
+  color: #168bff;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .branding-section {
+    padding: 75px 6%;
+  }
+
+  .branding-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-image {
+    height: 240px;
+  }
+
+  .brand-view {
+    opacity: 1;
+    transform: none;
+  }
+}
+.brand-image iframe {
+  .brand-image iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #ffffff;
+  pointer-events: none;
+}
+}
+.brand-image iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+  background: #fff;
+  pointer-events: none;
+}
+.branding-heading h2 {
+  font-weight: 900;
+}
+
+.branding-heading p {
+  font-weight: 500;
+}
+
+.brand-info > span {
+  font-weight: 700;
+}
+
+.brand-info h3 {
+  font-weight: 800;
+}
+
+.brand-info p {
+  font-weight: 500;
+}
+
+.brand-info a {
+  font-weight: 700;
+}

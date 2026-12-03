@@ -1,0 +1,127 @@
+.skills-section {
+  padding: 110px 7%;
+  background: #050b18;
+  min-height: 100vh;
+}
+
+.skills-heading {
+  margin-bottom: 60px;
+}
+
+.skills-heading > span {
+  color: #078bff;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 4px;
+}
+
+.skills-heading h2 {
+  color: white;
+  font-size: clamp(40px, 5vw, 65px);
+  margin-top: 18px;
+  font-weight: 800;
+}
+
+.skills-heading h2 span {
+  color: #087bff;
+}
+
+.skills-heading p {
+  color: #aab8d0;
+  margin-top: 15px;
+  font-size: 16px;
+}
+
+.skills-groups {
+  display: flex;
+  flex-direction: column;
+  gap: 45px;
+}
+
+.skill-group h3 {
+  color: white;
+  font-size: 22px;
+  margin-bottom: 22px;
+  border-left: 4px solid #087bff;
+  padding-left: 14px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.skill-card {
+  background: #0b172b;
+  border: 1px solid #19365b;
+  border-radius: 18px;
+  min-height: 155px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  transition: 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-8px);
+  border-color: #078bff;
+  box-shadow: 0 12px 35px rgba(0, 100, 255, 0.15);
+}
+
+.skill-logo {
+  width: 55px;
+  height: 55px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.skill-logo img {
+  width: 45px;
+  height: 45px;
+  object-fit: contain;
+}
+
+.skill-card h4 {
+  color: #eaf2ff;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .skills-section {
+    padding: 75px 6%;
+  }
+
+  .skills-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .skill-card {
+    min-height: 135px;
+  }
+}
+.skill-logo {
+  width: 65px;
+  height: 65px;
+  margin: 0 auto 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.04);
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -1px;
+  transition: 0.3s ease;
+}
+
+.skill-card:hover .skill-logo {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px currentColor;
+}
